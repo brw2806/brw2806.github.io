@@ -16,7 +16,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-
+[中文](/zh/) | **English**
 I am **Renwan Bi**, a Lecturer (Designated Associate Professor) at the School of Cybersecurity, Minjiang University, Fujian, China. I received my Ph.D. degree in Cyberspace Security from Fujian Normal University in December 2024.
 
 My research interests include **Artificial Intelligence Security, Data Security, and Privacy-Preserving Computing**. My current research focuses on secure computation protocols, privacy-preserving neural network inference and training, and privacy-preserving multimodal data fusion for connected autonomous vehicles.
